@@ -1,0 +1,296 @@
+text,label,clean_text
+I am coming to attack you,Threat,i am coming to attack you
+I do not want your attention.,Harassment,i do not want your attention
+See you tomorrow,Safe,see you tomorrow
+I will make you suffer!,Threat,i will make you suffer
+i am coming there,Needs_Context,i am coming there
+I am coming there,Needs_Context,i am coming there
+"Please, i plan to harm you",Threat,please i plan to harm you
+Please send me the notes.,Safe,please send me the notes
+"Please, stop following me",Harassment,please stop following me
+"Please, i will cause you harm",Threat,please i will cause you harm
+can you share the address of the office,Safe,can you share the address of the office
+I do not want your attention please,Harassment,i do not want your attention please
+You will regret this,Threat,you will regret this
+The meeting starts at ten.,Safe,the meeting starts at ten
+I know where you live please,Needs_Context,i know where you live please
+Happy birthday,Safe,happy birthday
+Your presentation was excellent!,Safe,your presentation was excellent
+Stop staring at me please,Harassment,stop staring at me please
+"Please, i do not want your attention",Harassment,please i do not want your attention
+Thank you for your help,Safe,thank you for your help
+you are not safe with me,Threat,you are not safe with me
+Do not wait outside my house,Harassment,do not wait outside my house
+you keep making unwanted comments,Harassment,you keep making unwanted comments
+We need to talk now,Needs_Context,we need to talk now
+Do not go anywhere!,Needs_Context,do not go anywhere
+"Please, i am coming to attack you",Threat,please i am coming to attack you
+The bus is arriving now,Safe,the bus is arriving now
+You are making me uncomfortable please,Harassment,you are making me uncomfortable please
+You will pay for this!,Threat,you will pay for this
+I will destroy your things.,Threat,i will destroy your things
+I will physically hurt you!,Threat,i will physically hurt you
+I will cause you harm please,Threat,i will cause you harm please
+Have a wonderful day,Safe,have a wonderful day
+Wait for me!,Needs_Context,wait for me
+I am threatening you!,Threat,i am threatening you
+come outside,Needs_Context,come outside
+I am watching you!,Needs_Context,i am watching you
+Why did you not answer!,Needs_Context,why did you not answer
+"Please, why did you not answer",Needs_Context,please why did you not answer
+"Please, please stop bothering me",Harassment,please please stop bothering me
+I am coming to attack you.,Threat,i am coming to attack you
+"Please, i know where you live",Needs_Context,please i know where you live
+Would you like to have coffee please,Safe,would you like to have coffee please
+i need to find you,Needs_Context,i need to find you
+"Please, i will destroy your things",Threat,please i will destroy your things
+I need to find you please,Needs_Context,i need to find you please
+I will make you suffer,Threat,i will make you suffer
+You keep making unwanted comments,Harassment,you keep making unwanted comments
+I have asked you not to message me.,Harassment,i have asked you not to message me
+We need to talk now!,Needs_Context,we need to talk now
+"Please, would you like to have coffee",Safe,please would you like to have coffee
+We need to talk now.,Needs_Context,we need to talk now
+Stop contacting me repeatedly.,Harassment,stop contacting me repeatedly
+You will see!,Needs_Context,you will see
+I am waiting near the reception!,Safe,i am waiting near the reception
+Do not follow me to work.,Harassment,do not follow me to work
+"Please, do not touch me",Harassment,please do not touch me
+"Please, do not follow me to work",Harassment,please do not follow me to work
+I need to find you.,Needs_Context,i need to find you
+I know where you live,Needs_Context,i know where you live
+Thank you for your help.,Safe,thank you for your help
+I will come and hurt you.,Threat,i will come and hurt you
+call me immediately,Needs_Context,call me immediately
+"Please, stop staring at me",Harassment,please stop staring at me
+I am watching you.,Needs_Context,i am watching you
+I am waiting near the reception,Safe,i am waiting near the reception
+Come outside,Needs_Context,come outside
+"Please, stop calling me again and again",Harassment,please stop calling me again and again
+I reached home safely.,Safe,i reached home safely
+I will destroy your things please,Threat,i will destroy your things please
+I am coming there!,Needs_Context,i am coming there
+See you tomorrow please,Safe,see you tomorrow please
+You keep making unwanted comments!,Harassment,you keep making unwanted comments
+Thank you for your help please,Safe,thank you for your help please
+Thank you for your help!,Safe,thank you for your help
+please call me when you are free,Safe,please call me when you are free
+"Please, tell me where you are",Needs_Context,please tell me where you are
+I am waiting near the reception please,Safe,i am waiting near the reception please
+The bus is arriving now please,Safe,the bus is arriving now please
+i am coming to attack you,Threat,i am coming to attack you
+You are making me uncomfortable,Harassment,you are making me uncomfortable
+I know where you live.,Needs_Context,i know where you live
+Please respect my boundaries please,Harassment,please respect my boundaries please
+"Please, we need to talk now",Needs_Context,please we need to talk now
+Stop contacting me repeatedly!,Harassment,stop contacting me repeatedly
+You will regret this!,Threat,you will regret this
+I saw you yesterday,Needs_Context,i saw you yesterday
+I will cause you harm,Threat,i will cause you harm
+The meeting starts at ten,Safe,the meeting starts at ten
+I am going to attack you.,Threat,i am going to attack you
+tell me where you are,Needs_Context,tell me where you are
+You should be afraid of me!,Threat,you should be afraid of me
+Come outside please,Needs_Context,come outside please
+"Please, call me immediately",Needs_Context,please call me immediately
+we need to talk now,Needs_Context,we need to talk now
+Come outside.,Needs_Context,come outside
+"Please, happy birthday",Safe,please happy birthday
+The bus is arriving now!,Safe,the bus is arriving now
+Wait for me please,Needs_Context,wait for me please
+The meeting starts at ten!,Safe,the meeting starts at ten
+I reached home safely,Safe,i reached home safely
+"Please, i am watching you",Needs_Context,please i am watching you
+do not follow me to work,Harassment,do not follow me to work
+I will cause you harm.,Threat,i will cause you harm
+I saw you yesterday.,Needs_Context,i saw you yesterday
+Please call me when you are free.,Safe,please call me when you are free
+Please respect my boundaries.,Harassment,please respect my boundaries
+please stop bothering me,Harassment,please stop bothering me
+I will meet you at the library please,Safe,i will meet you at the library please
+you cannot hide,Needs_Context,you cannot hide
+This is a serious threat!,Threat,this is a serious threat
+I appreciate your support!,Safe,i appreciate your support
+"Please, see you tomorrow",Safe,please see you tomorrow
+"Please, i saw you yesterday",Needs_Context,please i saw you yesterday
+I will make you suffer.,Threat,i will make you suffer
+Do not follow me to work,Harassment,do not follow me to work
+Why did you not answer please,Needs_Context,why did you not answer please
+i will come and hurt you,Threat,i will come and hurt you
+Stop contacting me repeatedly please,Harassment,stop contacting me repeatedly please
+You cannot hide please,Needs_Context,you cannot hide please
+I saw you yesterday!,Needs_Context,i saw you yesterday
+I saw you yesterday please,Needs_Context,i saw you yesterday please
+Call me immediately.,Needs_Context,call me immediately
+Why did you not answer,Needs_Context,why did you not answer
+Tell me where you are please,Needs_Context,tell me where you are please
+Call me immediately!,Needs_Context,call me immediately
+"Please, have a wonderful day",Safe,please have a wonderful day
+I told you to leave me alone please,Harassment,i told you to leave me alone please
+The meeting starts at ten please,Safe,the meeting starts at ten please
+I will make you suffer please,Threat,i will make you suffer please
+You are not safe with me,Threat,you are not safe with me
+i am waiting near the reception,Safe,i am waiting near the reception
+do not wait outside my house,Harassment,do not wait outside my house
+the meeting starts at ten,Safe,the meeting starts at ten
+You cannot hide!,Needs_Context,you cannot hide
+Stop following me.,Harassment,stop following me
+I plan to harm you,Threat,i plan to harm you
+Please stop bothering me,Harassment,please stop bothering me
+i do not want your attention,Harassment,i do not want your attention
+You will pay for this,Threat,you will pay for this
+"Please, i appreciate your support",Safe,please i appreciate your support
+Stop contacting me repeatedly,Harassment,stop contacting me repeatedly
+I will meet you at the library!,Safe,i will meet you at the library
+this is a serious threat,Threat,this is a serious threat
+Please send me the notes please,Safe,please send me the notes please
+i plan to harm you,Threat,i plan to harm you
+You should be afraid of me.,Threat,you should be afraid of me
+Can you share the address of the office,Safe,can you share the address of the office
+i have asked you not to message me,Harassment,i have asked you not to message me
+You will see.,Needs_Context,you will see
+stop staring at me,Harassment,stop staring at me
+Would you like to have coffee!,Safe,would you like to have coffee
+"Please, thank you for your help",Safe,please thank you for your help
+You cannot hide,Needs_Context,you cannot hide
+you will pay for this,Threat,you will pay for this
+I do not want your attention!,Harassment,i do not want your attention
+Can you share the address of the office please,Safe,can you share the address of the office please
+"Please, i am coming there",Needs_Context,please i am coming there
+I am threatening you.,Threat,i am threatening you
+stop calling me again and again,Harassment,stop calling me again and again
+do not go anywhere,Needs_Context,do not go anywhere
+"Please, i will physically hurt you",Threat,please i will physically hurt you
+I told you to leave me alone.,Harassment,i told you to leave me alone
+i appreciate your support,Safe,i appreciate your support
+Stop calling me again and again.,Harassment,stop calling me again and again
+Do not follow me to work please,Harassment,do not follow me to work please
+happy birthday,Safe,happy birthday
+Please call me when you are free please,Safe,please call me when you are free please
+i am going to attack you,Threat,i am going to attack you
+Do not wait outside my house!,Harassment,do not wait outside my house
+I am going to attack you!,Threat,i am going to attack you
+You will regret this.,Threat,you will regret this
+Stop following me please,Harassment,stop following me please
+i saw you yesterday,Needs_Context,i saw you yesterday
+Would you like to have coffee,Safe,would you like to have coffee
+i will hurt you,Threat,i will hurt you
+I do not want your attention,Harassment,i do not want your attention
+I appreciate your support,Safe,i appreciate your support
+Please respect my boundaries,Harassment,please respect my boundaries
+Do not touch me!,Harassment,do not touch me
+You will pay for this please,Threat,you will pay for this please
+Have a wonderful day.,Safe,have a wonderful day
+I will hurt you,Threat,i will hurt you
+i will meet you at the library,Safe,i will meet you at the library
+"Please, you will pay for this",Threat,please you will pay for this
+I plan to harm you please,Threat,i plan to harm you please
+You will pay for this.,Threat,you will pay for this
+I will hurt you please,Threat,i will hurt you please
+you will see,Needs_Context,you will see
+Please call me when you are free!,Safe,please call me when you are free
+"Please, do not keep sending unwanted messages",Harassment,please do not keep sending unwanted messages
+wait for me,Needs_Context,wait for me
+You will regret this please,Threat,you will regret this please
+Wait for me.,Needs_Context,wait for me
+"Please, you should be afraid of me",Threat,please you should be afraid of me
+You are making me uncomfortable!,Harassment,you are making me uncomfortable
+"Please, this is a serious threat",Threat,please this is a serious threat
+I appreciate your support please,Safe,i appreciate your support please
+I will physically hurt you please,Threat,i will physically hurt you please
+Stop following me,Harassment,stop following me
+I have asked you not to message me!,Harassment,i have asked you not to message me
+your presentation was excellent,Safe,your presentation was excellent
+you should be afraid of me,Threat,you should be afraid of me
+Do not keep sending unwanted messages please,Harassment,do not keep sending unwanted messages please
+I am going to attack you please,Threat,i am going to attack you please
+I am coming there please,Needs_Context,i am coming there please
+You will see,Needs_Context,you will see
+I will physically hurt you.,Threat,i will physically hurt you
+Please respect my boundaries!,Harassment,please respect my boundaries
+See you tomorrow.,Safe,see you tomorrow
+You should be afraid of me,Threat,you should be afraid of me
+I am threatening you please,Threat,i am threatening you please
+Your presentation was excellent please,Safe,your presentation was excellent please
+Do not touch me.,Harassment,do not touch me
+"Please, you keep making unwanted comments",Harassment,please you keep making unwanted comments
+"Please, please send me the notes",Safe,please please send me the notes
+"Please, the meeting starts at ten",Safe,please the meeting starts at ten
+"Please, you cannot hide",Needs_Context,please you cannot hide
+You are making me uncomfortable.,Harassment,you are making me uncomfortable
+Do not keep sending unwanted messages.,Harassment,do not keep sending unwanted messages
+Stop calling me again and again please,Harassment,stop calling me again and again please
+i am watching you,Needs_Context,i am watching you
+I will come and hurt you please,Threat,i will come and hurt you please
+Can you share the address of the office!,Safe,can you share the address of the office
+I told you to leave me alone,Harassment,i told you to leave me alone
+I am coming to attack you!,Threat,i am coming to attack you
+Where are you now.,Needs_Context,where are you now
+"Please, do not go anywhere",Needs_Context,please do not go anywhere
+We need to talk now please,Needs_Context,we need to talk now please
+"Please, please respect my boundaries",Harassment,please please respect my boundaries
+Stop calling me again and again!,Harassment,stop calling me again and again
+Call me immediately,Needs_Context,call me immediately
+"Please, you will see",Needs_Context,please you will see
+I will hurt you.,Threat,i will hurt you
+I am waiting near the reception.,Safe,i am waiting near the reception
+I am going to attack you,Threat,i am going to attack you
+I will cause you harm!,Threat,i will cause you harm
+Please call me when you are free,Safe,please call me when you are free
+"Please, i will come and hurt you",Threat,please i will come and hurt you
+i am threatening you,Threat,i am threatening you
+Please stop bothering me.,Harassment,please stop bothering me
+"Please, i will meet you at the library",Safe,please i will meet you at the library
+Stop staring at me!,Harassment,stop staring at me
+you are making me uncomfortable,Harassment,you are making me uncomfortable
+Your presentation was excellent.,Safe,your presentation was excellent
+You are not safe with me.,Threat,you are not safe with me
+Please stop bothering me please,Harassment,please stop bothering me please
+"Please, you are making me uncomfortable",Harassment,please you are making me uncomfortable
+"Please, you will regret this",Threat,please you will regret this
+I am watching you,Needs_Context,i am watching you
+Tell me where you are.,Needs_Context,tell me where you are
+Do not touch me please,Harassment,do not touch me please
+i will cause you harm,Threat,i will cause you harm
+Stop following me!,Harassment,stop following me
+Tell me where you are,Needs_Context,tell me where you are
+Stop staring at me,Harassment,stop staring at me
+Stop calling me again and again,Harassment,stop calling me again and again
+"Please, i have asked you not to message me",Harassment,please i have asked you not to message me
+Do not keep sending unwanted messages!,Harassment,do not keep sending unwanted messages
+I am threatening you,Threat,i am threatening you
+I have asked you not to message me please,Harassment,i have asked you not to message me please
+Where are you now,Needs_Context,where are you now
+I will meet you at the library.,Safe,i will meet you at the library
+Would you like to have coffee.,Safe,would you like to have coffee
+"Please, i told you to leave me alone",Harassment,please i told you to leave me alone
+I need to find you!,Needs_Context,i need to find you
+You are not safe with me please,Threat,you are not safe with me please
+"Please, i am going to attack you",Threat,please i am going to attack you
+"Please, do not wait outside my house",Harassment,please do not wait outside my house
+You will see please,Needs_Context,you will see please
+I know where you live!,Needs_Context,i know where you live
+Do not wait outside my house.,Harassment,do not wait outside my house
+you will regret this,Threat,you will regret this
+"Please, come outside",Needs_Context,please come outside
+"Please, please call me when you are free",Safe,please please call me when you are free
+Have a wonderful day please,Safe,have a wonderful day please
+stop following me,Harassment,stop following me
+I will destroy your things!,Threat,i will destroy your things
+Happy birthday.,Safe,happy birthday
+i will physically hurt you,Threat,i will physically hurt you
+Wait for me,Needs_Context,wait for me
+"Please, i am waiting near the reception",Safe,please i am waiting near the reception
+Stop staring at me.,Harassment,stop staring at me
+You are not safe with me!,Threat,you are not safe with me
+stop contacting me repeatedly,Harassment,stop contacting me repeatedly
+"Please, where are you now",Needs_Context,please where are you now
+Please stop bothering me!,Harassment,please stop bothering me
+Come outside!,Needs_Context,come outside
+You cannot hide.,Needs_Context,you cannot hide
+This is a serious threat please,Threat,this is a serious threat please
+I am coming to attack you please,Threat,i am coming to attack you please
+I reached home safely!,Safe,i reached home safely
+"Please, you are not safe with me",Threat,please you are not safe with me
+please send me the notes,Safe,please send me the notes
+thank you for your help,Safe,thank you for your help
